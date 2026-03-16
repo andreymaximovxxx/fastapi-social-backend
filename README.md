@@ -1,0 +1,1 @@
+# fastapi-social-backend\n\nRobust backend for a social blogging platform built with FastAPI, PostgreSQL, and Docker.\n\n## Technologies Used\n\nModern tech stack used to build this scalable application. See source files for details.\n\n## Installation & Setup\n\n1. Clone the repository.\n2. Install dependencies.\n3. Run the application.\n
